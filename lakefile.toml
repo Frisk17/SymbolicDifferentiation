@@ -1,0 +1,6 @@
+name = "SymbolicDifferentiation"
+version = "0.1.0"
+defaultTargets = ["SymbolicDifferentiation"]
+
+[[lean_lib]]
+name = "SymbolicDifferentiation"
